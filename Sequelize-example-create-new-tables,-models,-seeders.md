@@ -3,6 +3,7 @@ https://gist.github.com/JoeKarlsson/ebb1c714466ae3de88ae565fa9ba4779
 
 Create models and migrations 
 sequelize model:create --name User --attributes first_name:string,last_name:string,bio:text
+
 sequelize model:create --name Task --attributes title:string
 
 //example add new column to table
@@ -18,7 +19,10 @@ module.exports = {
     queryInterface.removeColumn( 'Users', 'email' );
   }
 };
+
+
 Seeding your database
+
 sequelize seed:create --name my-seed-file
 
 'use strict';
