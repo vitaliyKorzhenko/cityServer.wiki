@@ -56,3 +56,5 @@ https://gist.github.com/JoeKarlsson/ebb1c714466ae3de88ae565fa9ba4779
     `*/`
   `}`
 `};`
+# go go all seeders! 
+sequelize db:seed:all
